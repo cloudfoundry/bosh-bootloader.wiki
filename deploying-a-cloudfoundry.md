@@ -1,4 +1,4 @@
 follow the steps [here](https://github.com/cloudfoundry/bosh-bootloader/wiki/deploying-a-bosh-director)
 
-`# bbl create-lbs`
+`# bbl create-lbs --type cf`
 `# bosh deploy cf`
