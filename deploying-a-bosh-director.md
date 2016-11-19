@@ -1,1 +1,1 @@
-$ bbl up
+`$ bbl up`
